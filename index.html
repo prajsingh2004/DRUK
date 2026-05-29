@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home — Druk Homestay, Spiti Valley</title>
+<meta name="description" content="Authentic Spitian luxury homestay in Kaza, Spiti Valley.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<!-- ===== NAV ===== -->
+<header class="nav nav--transparent">
+  <div class="nav__inner">
+    <div class="nav__left">
+      <button class="nav__menu-trigger" data-menu-open aria-label="Open menu">
+        <span class="menu-btn"><span></span><span></span></span>
+        <span class="menu-btn__label">Menu</span>
+      </button>
+      <button class="nav__icon" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></button>
+    </div>
+    <a href="index.html" class="nav__logo">DRUK</a>
+    <div class="nav__right">
+      <button class="nav__owner" data-owner-open aria-label="Meet your host">
+        <span class="ring"></span>
+        <img src="assets/images/D11.png" alt="Sonam Ji, your host">
+      </button>
+      <button type="button" class="nav__cta" data-book-open>Book</button>
+    </div>
+  </div>
+  <nav class="nav__links"><a href="stay.html">Stay</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="travel.html">Travel</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<!-- ===== FULLSCREEN MENU ===== -->
+<div class="overlay-menu">
+  <button class="overlay-menu__close" data-menu-close>Close <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <nav class="overlay-nav">
+    <a href="index.html"><span class="idx">00</span>Home</a>
+    <a href="stay.html"><span class="idx">01</span>Stay</a><a href="dining.html"><span class="idx">02</span>Dining</a><a href="experiences.html"><span class="idx">03</span>Experiences</a><a href="travel.html"><span class="idx">04</span>Travel</a><a href="gallery.html"><span class="idx">05</span>Gallery</a><a href="reviews.html"><span class="idx">06</span>Reviews</a><a href="about.html"><span class="idx">07</span>About</a><a href="contact.html"><span class="idx">08</span>Contact</a>
+  </nav>
+  <div class="overlay-menu__foot">
+    <span>Kaza · Spiti Valley · Himachal Pradesh</span>
+    <span>+91 98765 43210</span>
+    <span>stay@drukhomestay.com</span>
+  </div>
+</div>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__media">
+      <video autoplay muted loop playsinline poster="assets/images/D1.png">
+        <source src="assets/videos/hero.mp4" type="video/mp4">
+        <source src="https://videos.pexels.com/video-files/2098988/2098988-uhd_2560_1440_30fps.mp4" type="video/mp4">
+      </video>
+    </div>
+  <div class="hero__content">
+    <div class="hero__inner" data-hero-stagger>
+      <span class="eyebrow hero__eyebrow">Kaza · Spiti Valley · 3,800m</span>
+      <h1 class="display">Where The Mountains Become Home</h1>
+      <p class="hero__sub">Experience authentic Spitian hospitality in the heart of Kaza — a quiet mountain home above the cold desert.</p>
+      <button type="button" class="btn btn--light" data-book-open>Book Your Stay</button>
+    </div>
+  </div>
+  <div class="hero__scroll"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<!-- BOOKING INVITATION BAR (white) -->
+<section class="book-bar" id="book">
+  <div class="wrap book-bar__inner reveal">
+    <div class="book-bar__text">
+      <span class="eyebrow">Reserve your stay</span>
+      <h2 class="h-md">Begin your Spiti journey</h2>
+    </div>
+    <button type="button" class="btn btn--solid" data-book-open>Check Availability</button>
+  </div>
+</section>
+
+<!-- INTRO / STORY -->
+<section class="section">
+  <div class="wrap">
+    <div class="intro">
+      <div class="intro__text reveal">
+        <span class="eyebrow">The Druk Welcome</span>
+        <h2 class="h-lg">A hidden home in the high desert</h2>
+        <p>Druk is not a hotel. It is a family home opened to the few who make the long road to Spiti — a place of thick mud walls, sun-warmed courtyards, and windows framing peaks that turn gold at dusk.</p>
+        <p>Here, time slows. Mornings begin with butter tea, afternoons with the rustle of prayer flags, and evenings around a shared table of food grown and gathered in the valley.</p>
+        <a href="about.html" class="link-u">Our Story <span class="arr">&rarr;</span></a>
+      </div>
+      <div class="intro__media reveal-img">
+        <img src="assets/images/D2.png" alt="Druk Homestay courtyard at dusk">
+        <span class="tag">Est. in the Land of Lamas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAY PREVIEW -->
+<section class="section--tight">
+  <div class="wrap">
+    <div class="split">
+      <div class="split__media reveal-img" data-parallax><div class="parallax-inner"><img src="assets/images/D3.png" alt="Druk guest room"></div></div>
+      <div class="split__body reveal">
+        <span class="eyebrow">The Stay</span>
+        <h3>Rooms that breathe with the valley</h3>
+        <p>Each of our rooms is a window onto the mountains — minimal, light-filled, warmed by traditional bukhari stoves, and dressed in handwoven Spitian textiles. Choose a Double for two, or a Triple for family and friends.</p>
+        <a href="stay.html" class="link-u">Discover Rooms <span class="arr">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DINING PREVIEW -->
+<section class="section--tight">
+  <div class="wrap">
+    <div class="split split--rev">
+      <div class="split__media reveal-img" data-parallax><div class="parallax-inner"><img src="assets/images/D4.png" alt="Traditional Spitian meal"></div></div>
+      <div class="split__body reveal">
+        <span class="eyebrow">The Table</span>
+        <h3>Traditional flavours of Spiti</h3>
+        <p>Our kitchen is the heart of the home. Sit down to steaming thukpa, hand-folded momos, roasted barley, and high-altitude vegetables — paired with endless butter tea and stories from Sonam Ji's family.</p>
+        <a href="dining.html" class="link-u">Explore Dining <span class="arr">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES BAND -->
+<section class="band">
+  <div class="band__media">
+      <video autoplay muted loop playsinline poster="assets/images/D5.png">
+        <source src="assets/videos/experiences.mp4" type="video/mp4">
+        <source src="https://videos.pexels.com/video-files/3214448/3214448-uhd_3840_2160_30fps.mp4" type="video/mp4">
+      </video>
+    </div>
+  <div class="band__content reveal">
+    <span class="eyebrow">Experiences</span>
+    <h2>"The journey to Spiti is long. The journey within it, longer still."</h2>
+    <div class="src">Beyond the homestay</div>
+  </div>
+</section>
+
+<!-- EXPERIENCES TRIO -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Curated by hand</span>
+      <h2 class="h-lg">Journeys into the high desert</h2>
+      <p>From cliffside monasteries to the world's highest villages, every experience is arranged with local guides who call these mountains home.</p>
+    </div>
+    <div class="trio">
+      <article class="tcard reveal">
+        <div class="tcard__media reveal-img"><img src="assets/images/D6.png" alt="Key Monastery"></div>
+        <div class="tcard__body"><span class="eyebrow">Monastery</span><h3>Key Monastery</h3>
+          <p>A thousand-year-old fortress of prayer, stacked like a honeycomb against the sky.</p>
+          <a href="experiences.html" class="link-u">Discover <span class="arr">&rarr;</span></a></div>
+      </article>
+      <article class="tcard reveal">
+        <div class="tcard__media reveal-img"><img src="assets/images/D7.png" alt="Langza village"></div>
+        <div class="tcard__body"><span class="eyebrow">Village</span><h3>Langza &amp; Fossils</h3>
+          <p>Beneath a giant Buddha, hunt for marine fossils on what was once an ocean floor.</p>
+          <a href="experiences.html" class="link-u">Discover <span class="arr">&rarr;</span></a></div>
+      </article>
+      <article class="tcard reveal">
+        <div class="tcard__media reveal-img"><img src="assets/images/D8.png" alt="Komic village"></div>
+        <div class="tcard__body"><span class="eyebrow">Highest</span><h3>Komic &amp; Hikkim</h3>
+          <p>The world's highest village and the highest post office — send a letter from the clouds.</p>
+          <a href="experiences.html" class="link-u">Discover <span class="arr">&rarr;</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TRAVEL PREVIEW -->
+<section class="section--tight">
+  <div class="wrap">
+    <div class="split">
+      <div class="split__media reveal-img" data-parallax><div class="parallax-inner"><img src="assets/images/D9.png" alt="Chandratal lake"></div></div>
+      <div class="split__body reveal">
+        <span class="eyebrow">Travel Services</span>
+        <h3>We chart your Spiti by hand</h3>
+        <p>Private taxis, village tours, monastery circuits, the unforgettable road to Chandratal, and fully custom itineraries — all arranged through trusted local drivers who know every bend of the valley.</p>
+        <a href="travel.html" class="link-u">Plan Your Route <span class="arr">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS PREVIEW -->
+<section class="section" style="background:var(--bg-warm)">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">In Their Words</span>
+      <h2 class="h-lg">Guests who found a home</h2>
+    </div>
+    <div class="reviews-grid">
+      <article class="rcard reveal">
+        <div class="rcard__quote">&ldquo;</div>
+        <div class="rcard__stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg></div>
+        <p class="rcard__text">We arrived strangers and left as family. Sonam Ji's warmth, the food, the silence of the mountains at night — Druk is the soul of Spiti.</p>
+        <div class="rcard__person">
+          <div class="rcard__avatar"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></div>
+          <div><div class="rcard__name">Elena Marchetti</div><div class="rcard__country">Italy</div></div>
+        </div>
+      </article>
+      <article class="rcard reveal">
+        <div class="rcard__quote">&ldquo;</div>
+        <div class="rcard__stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg></div>
+        <p class="rcard__text">The most beautiful place I have ever slept. You wake to peaks in your window and butter tea at your door. Utterly unforgettable.</p>
+        <div class="rcard__person">
+          <div class="rcard__avatar"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></div>
+          <div><div class="rcard__name">James Whitfield</div><div class="rcard__country">United Kingdom</div></div>
+        </div>
+      </article>
+      <article class="rcard reveal">
+        <div class="rcard__quote">&ldquo;</div>
+        <div class="rcard__stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg></div>
+        <p class="rcard__text">Minimal, calm, deeply human. The drive to Chandratal that they arranged was the highlight of our entire India journey.</p>
+        <div class="rcard__person">
+          <div class="rcard__avatar"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></div>
+          <div><div class="rcard__name">Aiko Tanaka</div><div class="rcard__country">Japan</div></div>
+        </div>
+      </article></div>
+    <div style="text-align:center;margin-top:3rem" class="reveal">
+      <a href="reviews.html" class="btn btn--ghost">Read All Reviews</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY CTA -->
+<section class="band" style="height:62vh">
+  <div class="band__media reveal-img" data-parallax><div class="parallax-inner" style="position:absolute;inset:-8% 0"><img src="assets/images/D10.png" alt="Spiti landscape" style="width:100%;height:100%;object-fit:cover"></div></div>
+  <div class="band__content reveal">
+    <span class="eyebrow">The Gallery</span>
+    <h2 style="font-style:normal">See Spiti through our window</h2>
+    <div style="margin-top:2rem"><a href="gallery.html" class="btn btn--light">Enter the Gallery</a></div>
+  </div>
+</section>
+
+
+  <div class="wrap section--tight">
+    <div class="newsletter reveal">
+      <h3>Letters from Spiti</h3>
+      <p>Seasonal notes on the valley, our table, and quiet offers — sent only a few times a year.</p>
+      <form data-newsletter>
+        <input type="email" placeholder="Your email address" required aria-label="Email">
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+  </div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="logo">DRUK</div>
+        <p>A small homestay in Kaza, Spiti Valley — where the mountains become home. Authentic Himalayan hospitality, a traditional table, and journeys into the high desert.</p>
+        <div class="footer__social">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z"/><path d="M8.5 9.5c.5 2 2 3.5 4 4 .6.2 1.2 0 1.5-.5l.3-.5 2 1c0 1-1 1.8-2 1.8-2.8 0-6-3.2-6-6 0-1 .8-2 1.8-2l1 2-.5.3c-.5.3-.7.9-.6 1.4z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <ul><li><a href="stay.html">Stay</a></li><li><a href="dining.html">Dining</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="travel.html">Travel</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div class="footer__col">
+        <h4>Visit Us</h4>
+        <ul>
+          <li>Druk Homestay</li>
+          <li>Kaza, Spiti Valley</li>
+          <li>Himachal Pradesh 172114</li>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:stay@drukhomestay.com">stay@drukhomestay.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Druk Homestay, Kaza, Spiti Valley</span>
+      <span>Crafted with care in the Himalaya</span>
+    </div>
+  </div>
+</footer>
+<!-- ===== FLOATING ACTION BUTTON ===== -->
+<div class="fab">
+  <div class="fab__items">
+    <button class="fab__item fab__item--book" type="button" data-book-open aria-label="Book your stay"><span class="tip">Book</span><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></button>
+    <a class="fab__item" href="tel:+919876543210" aria-label="Call"><span class="tip">Call</span><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+    <a class="fab__item" href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="tip">WhatsApp</span><svg viewBox="0 0 24 24"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z"/><path d="M8.5 9.5c.5 2 2 3.5 4 4 .6.2 1.2 0 1.5-.5l.3-.5 2 1c0 1-1 1.8-2 1.8-2.8 0-6-3.2-6-6 0-1 .8-2 1.8-2l1 2-.5.3c-.5.3-.7.9-.6 1.4z"/></svg></a>
+    <a class="fab__item" href="sms:+919876543210" aria-label="Message"><span class="tip">Message</span><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 20l1-4.2A8.4 8.4 0 0 1 3 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5z"/></svg></a>
+    <a class="fab__item" href="mailto:stay@drukhomestay.com" aria-label="Email"><span class="tip">Email</span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 6l9 7 9-7"/></svg></a>
+    <a class="fab__item" href="contact.html#map" aria-label="Location"><span class="tip">Location</span><svg viewBox="0 0 24 24"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
+  </div>
+  <button class="fab__main" aria-label="Quick contact"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+</div>
+<!-- ===== OWNER MODAL ===== -->
+<div class="owner-modal">
+  <div class="owner-modal__scrim"></div>
+  <aside class="owner-modal__sheet">
+    <button class="owner-modal__close" data-owner-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="owner-modal__hero">
+      <img class="owner-modal__avatar" src="assets/images/D11.png" alt="Sonam Ji">
+      <span class="eyebrow">Your Host</span>
+      <h3>Sonam Ji</h3>
+      <div class="owner-modal__role">Owner · Druk Homestay</div>
+    </div>
+    <div class="owner-modal__body">
+      <p class="owner-modal__welcome">"In Spiti, a guest is family. My door, my kitchen, and my mountains are yours."</p>
+      <p>Born and raised in the high desert of Spiti, I opened Druk to share the quiet rhythm of mountain life — the butter tea at dawn, the prayer flags on the ridge, the hush of snow against ancient stone.</p>
+      <p>Whether you wish to trek to a cliffside monastery, taste my mother's thukpa, or simply watch the light move across the valley, I will look after every detail of your stay.</p>
+    </div>
+    <div class="owner-modal__contacts">
+      <a href="https://wa.me/919876543210" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z"/><path d="M8.5 9.5c.5 2 2 3.5 4 4 .6.2 1.2 0 1.5-.5l.3-.5 2 1c0 1-1 1.8-2 1.8-2.8 0-6-3.2-6-6 0-1 .8-2 1.8-2l1 2-.5.3c-.5.3-.7.9-.6 1.4z"/></svg><span>Message me on WhatsApp</span></a>
+      <a href="tel:+919876543210"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>+91 98765 43210</span></a>
+      <a href="mailto:stay@drukhomestay.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 6l9 7 9-7"/></svg><span>stay@drukhomestay.com</span></a>
+    </div>
+  </aside>
+</div>
+<!-- ===== BOOKING SHEET (full-screen modal) ===== -->
+<div class="book-sheet" id="book" aria-hidden="true">
+  <div class="book-sheet__scrim" data-book-close></div>
+  <div class="book-sheet__panel" role="dialog" aria-modal="true" aria-label="Reserve your stay">
+    <button class="book-sheet__close" type="button" data-book-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="book-sheet__inner">
+      <div class="book-sheet__head">
+        <span class="eyebrow">Reserve your stay</span>
+        <h2>Begin your Spiti journey</h2>
+        <p class="book-sheet__sub">Tell us your dates and we will hold your room. Sonam Ji personally confirms every booking — usually within a day.</p>
+      </div>
+      <p class="book-sheet__includes">Every stay includes daily breakfast · butter tea at dawn · a guided walk to the prayer-flag ridge · and help arranging transfers &amp; treks.</p>
+      <form data-booking-form class="book-form">
+        <div class="book-form__grid">
+          <div class="bfield"><label>Check In</label><input type="date" name="checkIn" required></div>
+          <div class="bfield"><label>Check Out</label><input type="date" name="checkOut" required></div>
+          <div class="bfield"><label>Guests</label>
+            <select name="guests"><option>1 Guest</option><option selected>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5+ Guests</option></select></div>
+          <div class="bfield"><label>Rooms</label>
+            <select name="rooms"><option selected>1 Room</option><option>2 Rooms</option><option>3 Rooms</option></select></div>
+          <div class="bfield"><label>Room Type</label>
+            <select name="roomType"><option selected>Double Room</option><option>Triple Room</option></select></div>
+          <div class="bfield"><label>Name</label><input type="text" name="name" placeholder="Your name"></div>
+          <div class="bfield"><label>Email</label><input type="email" name="email" placeholder="you@email.com"></div>
+          <div class="bfield"><label>Phone</label><input type="tel" name="phone" placeholder="+91"></div>
+          <div class="bfield bfield--full"><label>Special Requests</label><input type="text" name="message" placeholder="Dietary needs, transfers, anything…"></div>
+        </div>
+        <div class="book-form__foot">
+          <p class="book-form__note">No request is too great and no detail too small.</p>
+          <button type="submit" class="book-form__submit">Send Request</button>
+        </div>
+        <p class="booking__msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</div>
+<!-- ===== SCRIPTS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="admin/google-sheet-config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/booking.js"></script>
+
+</body>
+</html>
